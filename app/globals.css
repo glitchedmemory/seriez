@@ -55,19 +55,12 @@ body {
   scrollbar-width: none;
 }
 
-/* Shimmer placeholder for loading images */
-@keyframes shimmer {
-  0% { background-position: 200% 0; }
-  100% { background-position: -200% 0; }
-}
+/* Placeholder for images that have not painted yet.
+   NOTE: no shimmer animation. A looping 1.5s animation on every fill image
+   (14+ per row) kept painting over already-loaded posters and never stopped,
+   which visually blanked the grid and burned CPU on mobile. */
 img[data-nimg="fill"] {
-  background: linear-gradient(110deg, #1a1a2e 30%, #252545 50%, #1a1a2e 70%);
-  background-size: 200% 100%;
-  animation: shimmer 1.5s infinite;
-}
-img[data-nimg="fill"][style*="color:transparent"] {
-  /* Only animate while loading (next/image sets color:transparent before load) */
-  animation: shimmer 1.5s infinite;
+  background: #1a1a2e;
 }
 
 /* Set while the user is actively dragging a scroll-snap container with the mouse. */

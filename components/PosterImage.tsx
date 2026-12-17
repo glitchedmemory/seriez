@@ -12,6 +12,14 @@ interface Props {
   sizes?: string;
   priority?: boolean;
   unoptimized?: boolean;
+  /*
+   * Native lazy-loading never fires for posters inside the horizontally
+   * scrollable / multi-column grids on this site: currentSrc stays empty and
+   * the browser issues zero requests, so the grid renders blank until the
+   * user scrolls far enough. Default to eager so every visible poster paints.
+   * Only pass eager={false} for genuinely off-screen galleries.
+   */
+  eager?: boolean;
 }
 
 const BOT_ALT_SUFFIX = " — Rated on Seriez, track your watch history at seriez.app";
@@ -26,6 +34,7 @@ export default function PosterImage({
   sizes = "(max-width: 768px) 128px, (max-width: 1200px) 160px, 200px",
   priority = false,
   unoptimized = false,
+  eager = true,
 }: Props) {
   const isBot = useIsBot();
   const displayAlt = isBot && alt ? `${alt}${BOT_ALT_SUFFIX}` : alt;
@@ -49,6 +58,7 @@ export default function PosterImage({
         className={`object-cover ${className}`}
         sizes={sizes}
         priority={priority}
+        loading={priority ? undefined : eager ? "eager" : "lazy"}
         unoptimized={unoptimized}
       />
     );
@@ -63,6 +73,7 @@ export default function PosterImage({
       className={`object-cover ${className}`}
       sizes={sizes}
       priority={priority}
+      loading={priority ? undefined : eager ? "eager" : "lazy"}
       unoptimized={unoptimized}
     />
   );
