@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { ReviewSection } from "@/components/ReviewSection";
+import { ReviewSection, type Review, type RatingStatsData } from "@/components/ReviewSection";
 import { StarInput } from "@/components/StarInput";
 import { createClient } from "@/lib/supabase/client";
 import { useTranslations } from "next-intl";
@@ -134,7 +134,7 @@ interface SeasonData {
   }[];
 }
 
-export default function SeasonInteractive({ data, mode }: { data: SeasonData; mode?: "buttons-only" | "reviews-only" | "episodes-only" }) {
+export default function SeasonInteractive({ data, mode, initialReviews, initialTotal, initialStats }: { data: SeasonData; mode?: "buttons-only" | "reviews-only" | "episodes-only"; initialReviews?: Review[]; initialTotal?: number; initialStats?: RatingStatsData | null; }) {
   const t = useTranslations();
   const [trackStatus, setTrackStatus] = useState<string | null>(null);
   const [trackLoading, setTrackLoading] = useState(false);
@@ -621,7 +621,7 @@ export default function SeasonInteractive({ data, mode }: { data: SeasonData; mo
       {/* Reviews */}
       {mode !== "buttons-only" && mode !== "episodes-only" && (
       <section className="mt-6">
-        <ReviewSection tmdbId={data.id} mediaType="tv" trackStatus={trackStatus} trackVersion={trackVersion} trackRating={rating} authUser={authUser} />
+        <ReviewSection tmdbId={data.id} mediaType="tv" trackStatus={trackStatus} trackVersion={trackVersion} trackRating={rating} authUser={authUser} initialReviews={initialReviews} initialTotal={initialTotal} initialStats={initialStats} />
       </section>
       )}
 

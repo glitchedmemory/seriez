@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { ReviewSection } from "@/components/ReviewSection";
+import { ReviewSection, type Review, type RatingStatsData } from "@/components/ReviewSection";
 import { StarInput } from "@/components/StarInput";
 import { createClient } from "@/lib/supabase/client";
 
@@ -94,7 +94,7 @@ interface DetailData {
   daysUntil?: number | null;
 }
 
-export default function DetailInteractive({ detail, mode }: { detail: DetailData; mode?: "buttons-only" | "reviews-only" }) {
+export default function DetailInteractive({ detail, mode, initialReviews, initialTotal, initialStats }: { detail: DetailData; mode?: "buttons-only" | "reviews-only"; initialReviews?: Review[]; initialTotal?: number; initialStats?: RatingStatsData | null; }) {
   const t = useTranslations();
   const [trackStatus, setTrackStatus] = useState<string | null>(null);
   const [trackLoading, setTrackLoading] = useState(false);
@@ -390,7 +390,7 @@ export default function DetailInteractive({ detail, mode }: { detail: DetailData
 
       {mode !== "buttons-only" && (
       <section className="mt-6">
-        <ReviewSection tmdbId={detail.id} mediaType={detail.type} trackStatus={trackStatus} trackVersion={trackVersion} trackRating={rating} authUser={authUser} />
+        <ReviewSection tmdbId={detail.id} mediaType={detail.type} trackStatus={trackStatus} trackVersion={trackVersion} trackRating={rating} authUser={authUser} initialReviews={initialReviews} initialTotal={initialTotal} initialStats={initialStats} />
       </section>
       )}
     </>

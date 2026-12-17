@@ -14,6 +14,7 @@ import { generateTVJsonLd, StructuredDataScript } from "@/lib/structured-data";
 import { unstable_cache } from "next/cache";
 import VisitTracker from "@/components/VisitTracker";
 import { saveTmdbCache, readTmdbCache } from "@/lib/tmdb";
+import { getReviewsForSSR } from "@/lib/reviews-server";
 
 const TMDB_BASE = "https://api.themoviedb.org/3";
 const ANILIST_API = "https://graphql.anilist.co";
@@ -280,6 +281,8 @@ export default async function SeasonPage({ params }: Props) {
     if (diff > 0) (data as any).daysUntil = diff;
   }
 
+  const reviewsSSR = await getReviewsForSSR(data.id, "tv");
+
   const jsonLd = generateTVJsonLd({
     title: data.title, description: data.overview, posterUrl: data.posterPath,
     rating: data.rating, ratingCount: data.voteCount, releaseYear: data.year,
@@ -311,7 +314,7 @@ export default async function SeasonPage({ params }: Props) {
             id: data.id, title: data.title, seasonNumber: data.seasonNumber,
             seasonName: data.seasonName, seasonPoster: data.seasonPoster,
             daysUntil: (data as any).daysUntil, episodes: data.episodes,
-          }} />
+          }} initialReviews={reviewsSSR.reviews} initialTotal={reviewsSSR.total} initialStats={reviewsSSR.stats} />
           <SeasonTrailers trailers={data.trailers} />
           <SeasonCast cast={data.cast} />
           <SeasonRecommendations items={data.similar} />

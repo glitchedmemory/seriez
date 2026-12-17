@@ -376,7 +376,7 @@ function renderStars(rating: number) {
   return <span className="inline-flex gap-px">{stars}</span>;
 }
 
-interface Review {
+export interface Review {
   id: string;
   username: string;
   content: string;
@@ -389,7 +389,7 @@ interface Review {
   createdAt: string;
 }
 
-interface RatingStatsData {
+export interface RatingStatsData {
   average: number;
   total: number;
   distribution: Record<number, number>;
@@ -402,6 +402,9 @@ export function ReviewSection({
   trackVersion = 0,
   authUser = null,
   trackRating = 0,
+  initialReviews,
+  initialTotal,
+  initialStats,
 }: {
   tmdbId: number;
   mediaType: string;
@@ -409,14 +412,17 @@ export function ReviewSection({
   trackVersion?: number;
   authUser?: { email?: string; user_metadata?: { username?: string } } | null;
   trackRating?: number;
+  initialReviews?: Review[];
+  initialTotal?: number;
+  initialStats?: RatingStatsData | null;
 }) {
-  const [reviews, setReviews] = useState<Review[]>([]);
-  const [stats, setStats] = useState<RatingStatsData | null>(null);
-  const [totalReviews, setTotalReviews] = useState(0);
+  const [reviews, setReviews] = useState<Review[]>(initialReviews ?? []);
+  const [stats, setStats] = useState<RatingStatsData | null>(initialStats ?? null);
+  const [totalReviews, setTotalReviews] = useState(initialTotal ?? 0);
   const [currentPage, setCurrentPage] = useState(1);
-  const [totalPages, setTotalPages] = useState(1);
+  const [totalPages, setTotalPages] = useState(Math.max(1, Math.ceil((initialTotal ?? 0) / 7)));
   const REVIEWS_PER_PAGE = 7;
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(!initialReviews);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
 

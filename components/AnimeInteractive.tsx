@@ -3,7 +3,7 @@ import { useState, useRef, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import type { AnimeDetail, AnimeEpisode } from "@/lib/anilist";
 import { getAnimeSagas, type AnimeSaga } from "@/lib/anime-sagas";
-import { ReviewSection } from "@/components/ReviewSection";
+import { ReviewSection, type Review, type RatingStatsData } from "@/components/ReviewSection";
 import { StarInput } from "@/components/StarInput";
 import { createClient } from "@/lib/supabase/client";
 import { stripHtml } from "@/lib/strip-html";
@@ -107,7 +107,7 @@ function formatDate(iso: string) {
   return `${months[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`;
 }
 
-export default function AnimeInteractive({ detail, episodes, mode }: { detail: AnimeDetail; episodes: AnimeEpisode[]; mode?: "buttons-only" | "reviews-only" | "episodes-only" }) {
+export default function AnimeInteractive({ detail, episodes, mode, initialReviews, initialTotal, initialStats }: { detail: AnimeDetail; episodes: AnimeEpisode[]; mode?: "buttons-only" | "reviews-only" | "episodes-only"; initialReviews?: Review[]; initialTotal?: number; initialStats?: RatingStatsData | null; }) {
   const [trackStatus, setTrackStatus] = useState<string | null>(null);
   const [trackLoading, setTrackLoading] = useState(false);
   const [rating, setRating] = useState(0);
@@ -634,7 +634,7 @@ export default function AnimeInteractive({ detail, episodes, mode }: { detail: A
       {/* Review section */}
       {mode !== "buttons-only" && mode !== "episodes-only" && (
       <div className="mt-8">
-        <ReviewSection tmdbId={detail.id} mediaType="anime" trackStatus={trackStatus} trackVersion={trackVersion} trackRating={rating} authUser={authUser} />
+        <ReviewSection tmdbId={detail.id} mediaType="anime" trackStatus={trackStatus} trackVersion={trackVersion} trackRating={rating} authUser={authUser} initialReviews={initialReviews} initialTotal={initialTotal} initialStats={initialStats} />
       </div>
       )}
     </div>

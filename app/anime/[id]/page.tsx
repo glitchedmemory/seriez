@@ -14,6 +14,7 @@ import type { Metadata } from "next";
 import { generateMovieJsonLd, generateTVJsonLd, StructuredDataScript } from "@/lib/structured-data";
 import VisitTracker from "@/components/VisitTracker";
 import ShareButton from "@/components/ShareButton";
+import { getReviewsForSSR } from "@/lib/reviews-server";
 
 // Pre-render popular anime at build time (top ~100 only — keep build light on 3.7GB RAM)
 export async function generateStaticParams() {
@@ -124,6 +125,8 @@ export default async function AnimePage({ params }: Props) {
   ]);
   if (!detail) notFound();
 
+  const reviewsSSR = await getReviewsForSSR(detail.id, "anime");
+
   detail.relations = enrichedRelations.length > 0 ? enrichedRelations : detail.relations;
   const isAnimeMovie = detail.format === "MOVIE";
   const animeJsonLd = isAnimeMovie
@@ -148,7 +151,7 @@ export default async function AnimePage({ params }: Props) {
         </AnimeHero>
         <AnimeSeasons relations={detail.relations} currentId={detail.id} currentTitle={detail.title} currentYear={detail.year} currentSeason={detail.season} />
         <AnimeOverview overview={detail.overview} />
-        <AnimeInteractive mode="reviews-only" detail={detail} episodes={episodes} />
+        <AnimeInteractive mode="reviews-only" detail={detail} episodes={episodes} initialReviews={reviewsSSR.reviews} initialTotal={reviewsSSR.total} initialStats={reviewsSSR.stats} />
         <AnimeInteractive mode="episodes-only" detail={detail} episodes={episodes} />
         <AnimeTrailer trailers={detail.trailers} />
         <AnimeCharacters staff={detail.staff} characters={detail.characters} />

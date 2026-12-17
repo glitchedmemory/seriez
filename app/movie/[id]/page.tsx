@@ -13,6 +13,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { generateMovieJsonLd, StructuredDataScript } from "@/lib/structured-data";
 import VisitTracker from "@/components/VisitTracker";
+import { getReviewsForSSR } from "@/lib/reviews-server";
 
 const TMDB_BASE = "https://api.themoviedb.org/3";
 const API_KEY = process.env.TMDB_API_KEY!;
@@ -85,6 +86,7 @@ export default async function MoviePage({ params }: Props) {
 
   try {
     const detail = await resolveMovieDetail(numId);
+    const reviewsSSR = await getReviewsForSSR(detail.id, detail.type);
     const jsonLd = generateMovieJsonLd({
       title: detail.title || "Unknown",
       description: detail.overview || "",
@@ -107,7 +109,7 @@ export default async function MoviePage({ params }: Props) {
           <div className="px-4 md:px-0">
             <MovieSeries detail={detail} />
             <MovieOverview overview={detail.overview} />
-            <DetailInteractive mode="reviews-only" detail={{ id: detail.id, type: detail.type, daysUntil: detail.daysUntil }} />
+            <DetailInteractive mode="reviews-only" detail={{ id: detail.id, type: detail.type, daysUntil: detail.daysUntil }} initialReviews={reviewsSSR.reviews} initialTotal={reviewsSSR.total} initialStats={reviewsSSR.stats} />
             <MovieTrailers videos={detail.videos} />
             <MovieCast cast={detail.cast} />
             <MovieRecommendations items={detail.similar} />
