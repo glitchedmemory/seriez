@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-11-23T08:04:01.187Z",
-  "week": "2026W46",
+  "generatedAt": "2026-12-14T12:00:01.497Z",
+  "week": "2026W49",
   "countries": {
     "US": [
       {
-        "id": 1567605,
-        "title": "Ebenezer",
-        "poster": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
         "year": 2026,
-        "rating": 7.5,
+        "rating": 7.6,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$19,012,017"
+          "gross": "$22,140,866"
         }
       },
       {
-        "id": 1117898,
-        "title": "The Cat in the Hat",
-        "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+        "id": 1400336,
+        "title": "Focker In-Law",
+        "poster": "https://image.tmdb.org/t/p/w780/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
         "year": 2026,
         "rating": 7,
         "type": "movie",
@@ -30,58 +30,28 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$11,300,531"
+          "gross": "$9,048,365"
         }
       },
       {
-        "id": 1381071,
-        "title": "Godzilla Minus Zero",
-        "poster": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+        "id": 1078446,
+        "title": "Violent Night 2",
+        "poster": "https://image.tmdb.org/t/p/w780/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
         "year": 2026,
-        "rating": 7.7,
+        "rating": 6.8,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$8,531,067"
+          "gross": "$7,557,565"
         }
       },
       {
-        "id": 656908,
-        "title": "Ramayana: Rise of a Legend",
-        "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-        "year": 2026,
-        "rating": 7.4,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$5,802,929"
-        }
-      },
-      {
-        "id": 1765072,
-        "title": "You Can See Everything",
-        "poster": "https://image.tmdb.org/t/p/w780/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-        "year": 2026,
-        "rating": 8.8,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$5,357,520"
-        }
-      },
-      {
-        "id": 1437511,
-        "title": "How to Rob a Bank",
-        "poster": "https://image.tmdb.org/t/p/w780/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
         "year": 2026,
         "rating": 6.4,
         "type": "movie",
@@ -90,45 +60,13 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$5,186,118"
+          "gross": "$7,025,790"
         }
       },
       {
-        "id": 1562642,
-        "title": "Ghost Soldier",
-        "poster": "https://image.tmdb.org/t/p/w780/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-        "year": 2026,
-        "rating": 9,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$5,103,780"
-        }
-      }
-    ],
-    "GB": [
-      {
-        "id": 1567605,
-        "title": "Ebenezer",
-        "poster": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
-        "year": 2026,
-        "rating": 7.5,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$5,811,445"
-        }
-      },
-      {
-        "id": 1286656,
-        "title": "I Play Rocky",
-        "poster": "https://image.tmdb.org/t/p/w780/jKW6b89n5EGbJXtxTZYBcDHLpYg.jpg",
+        "id": 969681,
+        "title": "Spider-Man: Brand New Day",
+        "poster": "https://image.tmdb.org/t/p/w780/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
         "year": 2026,
         "rating": 8.4,
         "type": "movie",
@@ -137,120 +75,13 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$1,503,856"
-        }
-      },
-      {
-        "id": 656908,
-        "title": "Ramayana: Rise of a Legend",
-        "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-        "year": 2026,
-        "rating": 7.4,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$1,447,656"
-        }
-      },
-      {
-        "id": 891621,
-        "title": "Wild Horse Nine",
-        "poster": "https://image.tmdb.org/t/p/w780/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-        "year": 2026,
-        "rating": 7.9,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$894,714"
-        }
-      },
-      {
-        "id": 1195803,
-        "title": "Wicker",
-        "poster": "https://image.tmdb.org/t/p/w780/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-        "year": 2026,
-        "rating": 7.4,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$868,115"
-        }
-      },
-      {
-        "id": 1381071,
-        "title": "Godzilla Minus Zero",
-        "poster": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-        "year": 2026,
-        "rating": 7.7,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$655,915"
-        }
-      },
-      {
-        "id": 1375441,
-        "title": "Primetime",
-        "poster": "https://image.tmdb.org/t/p/w780/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-        "year": 2026,
-        "rating": 6.8,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$604,444"
-        }
-      }
-    ],
-    "AU": [
-      {
-        "id": 1765072,
-        "title": "You Can See Everything",
-        "poster": "https://image.tmdb.org/t/p/w780/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-        "year": 2026,
-        "rating": 8.8,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$2,333,937"
-        }
-      },
-      {
-        "id": 656908,
-        "title": "Ramayana: Rise of a Legend",
-        "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-        "year": 2026,
-        "rating": 7.4,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$1,337,852"
+          "gross": "$5,005,119"
         }
       },
       {
         "id": 1567605,
         "title": "Ebenezer",
-        "poster": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+        "poster": "https://image.tmdb.org/t/p/w780/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
         "year": 2026,
         "rating": 7.5,
         "type": "movie",
@@ -259,43 +90,120 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$671,932"
+          "gross": "$4,271,160"
         }
       },
       {
-        "id": 1195803,
-        "title": "Wicker",
-        "poster": "https://image.tmdb.org/t/p/w780/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+        "id": 1286656,
+        "title": "I Play Rocky",
+        "poster": "https://image.tmdb.org/t/p/w780/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
         "year": 2026,
-        "rating": 7.4,
+        "rating": 8.3,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$510,593"
+          "gross": "$3,205,720"
         }
-      },
+      }
+    ],
+    "GB": [
       {
-        "id": 1381071,
-        "title": "Godzilla Minus Zero",
-        "poster": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
         "year": 2026,
-        "rating": 7.7,
+        "rating": 7.6,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$497,960"
+          "gross": "$3,195,597"
         }
       },
       {
-        "id": 1437511,
-        "title": "How to Rob a Bank",
-        "poster": "https://image.tmdb.org/t/p/w780/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+        "id": 1400336,
+        "title": "Focker In-Law",
+        "poster": "https://image.tmdb.org/t/p/w780/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+        "year": 2026,
+        "rating": 7,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$2,014,833"
+        }
+      },
+      {
+        "id": 1567605,
+        "title": "Ebenezer",
+        "poster": "https://image.tmdb.org/t/p/w780/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
+        "year": 2026,
+        "rating": 7.5,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$1,765,163"
+        }
+      },
+      {
+        "id": 1117898,
+        "title": "The Cat in the Hat",
+        "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+        "year": 2026,
+        "rating": 7.3,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$1,491,082"
+        }
+      },
+      {
+        "id": 1707785,
+        "title": "Andre Rieu's 2026 Christmas Concert Let It Snow",
+        "poster": "https://image.tmdb.org/t/p/w780/6jVby5VFD1fKSwe0Q1q7X4G3fbN.jpg",
+        "year": 2026,
+        "rating": 0,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$1,138,682"
+        }
+      },
+      {
+        "id": 1765072,
+        "title": "You Can See Everything",
+        "poster": "https://image.tmdb.org/t/p/w780/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+        "year": 2026,
+        "rating": 8.3,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$1,086,654"
+        }
+      },
+      {
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
         "year": 2026,
         "rating": 6.4,
         "type": "movie",
@@ -304,44 +212,74 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$380,219"
-        }
-      },
-      {
-        "id": 1375441,
-        "title": "Primetime",
-        "poster": "https://image.tmdb.org/t/p/w780/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-        "year": 2026,
-        "rating": 6.8,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$312,294"
+          "gross": "$1,065,260"
         }
       }
     ],
-    "MX": [
+    "AU": [
       {
-        "id": 1567605,
-        "title": "Ebenezer",
-        "poster": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
         "year": 2026,
-        "rating": 7.5,
+        "rating": 7.6,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$2,387,447"
+          "gross": "$2,337,099"
+        }
+      },
+      {
+        "id": 1400336,
+        "title": "Focker In-Law",
+        "poster": "https://image.tmdb.org/t/p/w780/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+        "year": 2026,
+        "rating": 7,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$1,045,467"
+        }
+      },
+      {
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+        "year": 2026,
+        "rating": 6.4,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$473,700"
+        }
+      },
+      {
+        "id": 1707785,
+        "title": "Andre Rieu's 2026 Christmas Concert Let It Snow",
+        "poster": "https://image.tmdb.org/t/p/w780/6jVby5VFD1fKSwe0Q1q7X4G3fbN.jpg",
+        "year": 2026,
+        "rating": 0,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$440,582"
         }
       },
       {
         "id": 0,
-        "title": "Firecrackers and Magnolias",
+        "title": "Heated Rivalry",
         "poster": null,
         "year": 0,
         "rating": 0,
@@ -351,43 +289,28 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$1,796,380"
+          "gross": "$323,062"
         }
       },
       {
-        "id": 1381071,
-        "title": "Godzilla Minus Zero",
-        "poster": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+        "id": 1765072,
+        "title": "You Can See Everything",
+        "poster": "https://image.tmdb.org/t/p/w780/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
         "year": 2026,
-        "rating": 7.7,
+        "rating": 8.3,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$1,495,127"
+          "gross": "$314,153"
         }
       },
       {
-        "id": 1406492,
-        "title": "La venganza del Charro Negro",
-        "poster": "https://image.tmdb.org/t/p/w780/tLshatfzePSxL77SddT64HUPjVG.jpg",
-        "year": 2026,
-        "rating": 7,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$1,477,094"
-        }
-      },
-      {
-        "id": 1286656,
-        "title": "I Play Rocky",
-        "poster": "https://image.tmdb.org/t/p/w780/jKW6b89n5EGbJXtxTZYBcDHLpYg.jpg",
+        "id": 969681,
+        "title": "Spider-Man: Brand New Day",
+        "poster": "https://image.tmdb.org/t/p/w780/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
         "year": 2026,
         "rating": 8.4,
         "type": "movie",
@@ -396,13 +319,90 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$1,438,377"
+          "gross": "$262,091"
+        }
+      }
+    ],
+    "MX": [
+      {
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "year": 2026,
+        "rating": 7.6,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$1,427,911"
         }
       },
       {
-        "id": 1117898,
-        "title": "The Cat in the Hat",
-        "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+        "year": 2026,
+        "rating": 6.4,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$398,154"
+        }
+      },
+      {
+        "id": 1078446,
+        "title": "Violent Night 2",
+        "poster": "https://image.tmdb.org/t/p/w780/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+        "year": 2026,
+        "rating": 6.8,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$288,716"
+        }
+      },
+      {
+        "id": 1286656,
+        "title": "I Play Rocky",
+        "poster": "https://image.tmdb.org/t/p/w780/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+        "year": 2026,
+        "rating": 8.3,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$112,343"
+        }
+      },
+      {
+        "id": 791523,
+        "title": "Wildwood",
+        "poster": "https://image.tmdb.org/t/p/w780/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "year": 2026,
+        "rating": 8.3,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$37,185"
+        }
+      },
+      {
+        "id": 1452168,
+        "title": "Behemoth!",
+        "poster": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
         "year": 2026,
         "rating": 7,
         "type": "movie",
@@ -411,39 +411,7 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$902,168"
-        }
-      },
-      {
-        "id": 791523,
-        "title": "Wildwood",
-        "poster": "https://image.tmdb.org/t/p/w780/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-        "year": 2026,
-        "rating": 8.5,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$519,202"
-        }
-      }
-    ],
-    "KR": [
-      {
-        "id": 1368337,
-        "title": "The Odyssey",
-        "poster": "https://image.tmdb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-        "year": 2026,
-        "rating": 8,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$119,049"
+          "gross": "$35,165"
         }
       },
       {
@@ -458,28 +426,90 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$99,545"
+          "gross": "$2,519"
         }
-      },
+      }
+    ],
+    "KR": [
       {
-        "id": 1339713,
-        "title": "Obsession",
-        "poster": "https://image.tmdb.org/t/p/w780/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+        "id": 1244809,
+        "title": "White Blast",
+        "poster": "https://image.tmdb.org/t/p/w780/9wGsCLpEplo8mh1YDklI5znT1mE.jpg",
         "year": 2026,
-        "rating": 8.2,
+        "rating": 7.5,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$2,710"
+          "gross": "$1,200,000"
         }
       },
       {
-        "id": 1503762,
-        "title": "Sense and Sensibility",
-        "poster": "https://image.tmdb.org/t/p/w780/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+        "id": 0,
+        "title": "Crayon Shin-chan the Movie: Spooky! My Yokai Vocation",
+        "poster": null,
+        "year": 0,
+        "rating": 0,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$1,100,000"
+        }
+      },
+      {
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+        "year": 2026,
+        "rating": 6.4,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$625,536"
+        }
+      },
+      {
+        "id": 1586876,
+        "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
+        "poster": "https://image.tmdb.org/t/p/w780/2sapvk8OG1rmaS2PquLnfyoMvOS.jpg",
+        "year": 2026,
+        "rating": 7.8,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$314,163"
+        }
+      },
+      {
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "year": 2026,
+        "rating": 7.6,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$176,942"
+        }
+      },
+      {
+        "id": 950028,
+        "title": "The Invite",
+        "poster": "https://image.tmdb.org/t/p/w780/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
         "year": 2026,
         "rating": 7.2,
         "type": "movie",
@@ -488,43 +518,13 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$2,426"
+          "gross": "$56,839"
         }
       },
       {
-        "id": 0,
-        "title": "Avengers: Endgame2026 Re-release",
-        "poster": null,
-        "year": 0,
-        "rating": 0,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$653"
-        }
-      },
-      {
-        "id": 1255833,
-        "title": "Whalefall",
-        "poster": "https://image.tmdb.org/t/p/w780/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-        "year": 2026,
-        "rating": 6.6,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$428"
-        }
-      },
-      {
-        "id": 1283515,
-        "title": "Verity",
-        "poster": "https://image.tmdb.org/t/p/w780/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+        "id": 1452168,
+        "title": "Behemoth!",
+        "poster": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
         "year": 2026,
         "rating": 7,
         "type": "movie",
@@ -533,7 +533,7 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$88"
+          "gross": "$40,260"
         }
       }
     ],
@@ -543,21 +543,66 @@
         "title": "Godzilla Minus Zero",
         "poster": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
         "year": 2026,
-        "rating": 7.7,
+        "rating": 7.6,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$5,392,076"
+          "gross": "$1,516,343"
         }
       },
       {
-        "id": 0,
-        "title": "Mama ga mo Kono Sekai ni Inakute mo: Watashi no Inochi no Nikki",
-        "poster": null,
-        "year": 0,
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+        "year": 2026,
+        "rating": 6.4,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$1,493,574"
+        }
+      },
+      {
+        "id": 1586876,
+        "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
+        "poster": "https://image.tmdb.org/t/p/w780/2sapvk8OG1rmaS2PquLnfyoMvOS.jpg",
+        "year": 2026,
+        "rating": 7.8,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$758,849"
+        }
+      },
+      {
+        "id": 920167,
+        "title": "Witch on the Holy Night",
+        "poster": "https://image.tmdb.org/t/p/w780/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
+        "year": 2026,
+        "rating": 9,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$584,225"
+        }
+      },
+      {
+        "id": 1675182,
+        "title": "All Our Tomorrows",
+        "poster": "https://image.tmdb.org/t/p/w780/dMshFLkfw8VUEbVkL6D025qImmb.jpg",
+        "year": 2026,
         "rating": 0,
         "type": "movie",
         "backdrop": null,
@@ -565,13 +610,60 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$987,304"
+          "gross": "$266,988"
         }
       },
       {
-        "id": 1586876,
-        "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
-        "poster": "https://image.tmdb.org/t/p/w780/2sapvk8OG1rmaS2PquLnfyoMvOS.jpg",
+        "id": 1739765,
+        "title": "Your Story",
+        "poster": "https://image.tmdb.org/t/p/w780/8H0YN4J0iuPyC4SjtU5fdooLciH.jpg",
+        "year": 2026,
+        "rating": 0,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$241,922"
+        }
+      },
+      {
+        "id": 1694711,
+        "title": "Armored Trooper VOTOMS: Die Graue Hexe - Part 1",
+        "poster": "https://image.tmdb.org/t/p/w780/2EQ3JA0NT6bDg0xoZlYWGSBbzqO.jpg",
+        "year": 2026,
+        "rating": 9.5,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$192,767"
+        }
+      }
+    ],
+    "FR": [
+      {
+        "id": 1084728,
+        "title": "Asterix: The Kingdom of Nubia",
+        "poster": "https://image.tmdb.org/t/p/w780/mxDsm7jKW1G7LNTtvp1C0ID9gN5.jpg",
+        "year": 2026,
+        "rating": 6.1,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": ""
+        }
+      },
+      {
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
         "year": 2026,
         "rating": 7.6,
         "type": "movie",
@@ -580,75 +672,28 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$894,235"
+          "gross": ""
         }
       },
       {
-        "id": 1236857,
-        "title": "Liberated from Paradise: Resonance of the Heart",
-        "poster": "https://image.tmdb.org/t/p/w780/cp9XcvYQgwFPQgfDi3Yjjq2I3dI.jpg",
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
         "year": 2026,
-        "rating": 0,
+        "rating": 6.4,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$649,031"
+          "gross": ""
         }
       },
       {
-        "id": 1590933,
-        "title": "You, Like a Star",
-        "poster": "https://image.tmdb.org/t/p/w780/w1pZb4owHCmwikGMZ8NU11ssKYp.jpg",
-        "year": 2026,
-        "rating": 8,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$614,667"
-        }
-      },
-      {
-        "id": 1567605,
-        "title": "Ebenezer",
-        "poster": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
-        "year": 2026,
-        "rating": 7.5,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$563,059"
-        }
-      },
-      {
-        "id": 1707955,
-        "title": "Cursed Meme",
-        "poster": "https://image.tmdb.org/t/p/w780/oNxY2SZCupU1Bvh1hBPDovZZ9nq.jpg",
-        "year": 2026,
-        "rating": 8,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$435,266"
-        }
-      }
-    ],
-    "FR": [
-      {
-        "id": 1193614,
-        "title": "Il faut brûler maman",
-        "poster": "https://image.tmdb.org/t/p/w780/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
+        "id": 1568223,
+        "title": "Claude",
+        "poster": "https://image.tmdb.org/t/p/w780/pLm5YMcyL6vNeRDNac9LcYp1yxh.jpg",
         "year": 2026,
         "rating": 5.1,
         "type": "movie",
@@ -661,11 +706,11 @@
         }
       },
       {
-        "id": 13188,
-        "title": "Scrooge",
-        "poster": "https://image.tmdb.org/t/p/w780/sxLRt2u5xgUgkrIAPyE0KiiSVnX.jpg",
-        "year": 1951,
-        "rating": 7.4,
+        "id": 76757,
+        "title": "Jupiter Ascending",
+        "poster": "https://image.tmdb.org/t/p/w780/xzQ25m9vrdyvpLX74T3B3KB40Ou.jpg",
+        "year": 2015,
+        "rating": 5.5,
         "type": "movie",
         "backdrop": null,
         "overview": "",
@@ -676,11 +721,11 @@
         }
       },
       {
-        "id": 1437925,
-        "title": "Moulin",
-        "poster": "https://image.tmdb.org/t/p/w780/f3yopLJXRBcPvgkfRji1jloDrxd.jpg",
+        "id": 1613021,
+        "title": "Camembert",
+        "poster": "https://image.tmdb.org/t/p/w780/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
         "year": 2026,
-        "rating": 6.3,
+        "rating": 6.6,
         "type": "movie",
         "backdrop": null,
         "overview": "",
@@ -691,56 +736,11 @@
         }
       },
       {
-        "id": 1418998,
-        "title": "Karma",
-        "poster": "https://image.tmdb.org/t/p/w780/Au9usXVhCfHlJA5yucz1UsRz3K1.jpg",
+        "id": 1400336,
+        "title": "Focker In-Law",
+        "poster": "https://image.tmdb.org/t/p/w780/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
         "year": 2026,
-        "rating": 7.4,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": ""
-        }
-      },
-      {
-        "id": 1003494,
-        "title": "Women on Trial",
-        "poster": "https://image.tmdb.org/t/p/w780/fArOu0NgRfth0zH5YqRu1os478v.jpg",
-        "year": 2026,
-        "rating": 7.5,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": ""
-        }
-      },
-      {
-        "id": 82695,
-        "title": "Les Misérables",
-        "poster": "https://image.tmdb.org/t/p/w780/6CuzBs2Lb8At7qQr64mLXg2RYRb.jpg",
-        "year": 2012,
-        "rating": 7.3,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": ""
-        }
-      },
-      {
-        "id": 891621,
-        "title": "Wild Horse Nine",
-        "poster": "https://image.tmdb.org/t/p/w780/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-        "year": 2026,
-        "rating": 7.9,
+        "rating": 7,
         "type": "movie",
         "backdrop": null,
         "overview": "",
@@ -753,191 +753,39 @@
     ],
     "DE": [
       {
-        "id": 1525072,
-        "title": "The Perfect Holiday",
-        "poster": "https://image.tmdb.org/t/p/w780/cNSQoDGWbnSVex9bkffBju1a8Lt.jpg",
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
         "year": 2026,
-        "rating": 7.7,
+        "rating": 7.6,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$2,493,423"
+          "gross": "$2,789,343"
         }
       },
       {
-        "id": 1567605,
-        "title": "Ebenezer",
-        "poster": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+        "id": 1185542,
+        "title": "Agnes & Amir",
+        "poster": "https://image.tmdb.org/t/p/w780/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
         "year": 2026,
-        "rating": 7.5,
+        "rating": 8,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$1,632,120"
+          "gross": "$1,062,887"
         }
       },
       {
-        "id": 891621,
-        "title": "Wild Horse Nine",
-        "poster": "https://image.tmdb.org/t/p/w780/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-        "year": 2026,
-        "rating": 7.9,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$723,809"
-        }
-      },
-      {
-        "id": 1400837,
-        "title": "Other Mommy",
-        "poster": "https://image.tmdb.org/t/p/w780/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
-        "year": 2026,
-        "rating": 6.5,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$596,112"
-        }
-      },
-      {
-        "id": 791523,
-        "title": "Wildwood",
-        "poster": "https://image.tmdb.org/t/p/w780/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-        "year": 2026,
-        "rating": 8.5,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$594,675"
-        }
-      },
-      {
-        "id": 1381071,
-        "title": "Godzilla Minus Zero",
-        "poster": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-        "year": 2026,
-        "rating": 7.7,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$454,370"
-        }
-      },
-      {
-        "id": 1477572,
-        "title": "Visitation",
-        "poster": "https://image.tmdb.org/t/p/w780/8Y26ELwCVDSuVWcxJLTEmNTGVt8.jpg",
-        "year": 2026,
-        "rating": 6.8,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$417,524"
-        }
-      }
-    ],
-    "ES": [
-      {
-        "id": 1567605,
-        "title": "Ebenezer",
-        "poster": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
-        "year": 2026,
-        "rating": 7.5,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$1,041,974"
-        }
-      },
-      {
-        "id": 1422041,
-        "title": "LA BOLA NEGRA",
-        "poster": "https://image.tmdb.org/t/p/w780/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
-        "year": 2026,
-        "rating": 7.9,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$744,725"
-        }
-      },
-      {
-        "id": 1117898,
-        "title": "The Cat in the Hat",
-        "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-        "year": 2026,
-        "rating": 7,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$629,582"
-        }
-      },
-      {
-        "id": 1522071,
-        "title": "Pray for Us",
-        "poster": "https://image.tmdb.org/t/p/w780/6CWXhVFfin3zh1LZ5HsWnzTXTPN.jpg",
-        "year": 2026,
-        "rating": 7,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$579,145"
-        }
-      },
-      {
-        "id": 891621,
-        "title": "Wild Horse Nine",
-        "poster": "https://image.tmdb.org/t/p/w780/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-        "year": 2026,
-        "rating": 7.9,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$396,105"
-        }
-      },
-      {
-        "id": 1437511,
-        "title": "How to Rob a Bank",
-        "poster": "https://image.tmdb.org/t/p/w780/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
         "year": 2026,
         "rating": 6.4,
         "type": "movie",
@@ -946,13 +794,150 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$322,866"
+          "gross": "$1,050,952"
         }
       },
       {
-        "id": 1263337,
-        "title": "Heart of the Beast",
-        "poster": "https://image.tmdb.org/t/p/w780/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+        "id": 1084728,
+        "title": "Asterix: The Kingdom of Nubia",
+        "poster": "https://image.tmdb.org/t/p/w780/mxDsm7jKW1G7LNTtvp1C0ID9gN5.jpg",
+        "year": 2026,
+        "rating": 6.1,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$901,049"
+        }
+      },
+      {
+        "id": 1567605,
+        "title": "Ebenezer",
+        "poster": "https://image.tmdb.org/t/p/w780/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
+        "year": 2026,
+        "rating": 7.5,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$835,937"
+        }
+      },
+      {
+        "id": 1765072,
+        "title": "You Can See Everything",
+        "poster": "https://image.tmdb.org/t/p/w780/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+        "year": 2026,
+        "rating": 8.3,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$737,411"
+        }
+      },
+      {
+        "id": 1400336,
+        "title": "Focker In-Law",
+        "poster": "https://image.tmdb.org/t/p/w780/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+        "year": 2026,
+        "rating": 7,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$580,272"
+        }
+      }
+    ],
+    "ES": [
+      {
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "year": 2026,
+        "rating": 7.6,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$1,302,404"
+        }
+      },
+      {
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+        "year": 2026,
+        "rating": 6.4,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$830,272"
+        }
+      },
+      {
+        "id": 1400336,
+        "title": "Focker In-Law",
+        "poster": "https://image.tmdb.org/t/p/w780/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+        "year": 2026,
+        "rating": 7,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$446,279"
+        }
+      },
+      {
+        "id": 1567605,
+        "title": "Ebenezer",
+        "poster": "https://image.tmdb.org/t/p/w780/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
+        "year": 2026,
+        "rating": 7.5,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$278,885"
+        }
+      },
+      {
+        "id": 1648071,
+        "title": "Desposados",
+        "poster": "https://image.tmdb.org/t/p/w780/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+        "year": 2026,
+        "rating": 5,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$261,499"
+        }
+      },
+      {
+        "id": 1422041,
+        "title": "LA BOLA NEGRA",
+        "poster": "https://image.tmdb.org/t/p/w780/1RQ59MdEDsd3ArHJsf0luS6R6Dd.jpg",
         "year": 2026,
         "rating": 7.8,
         "type": "movie",
@@ -961,61 +946,31 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$257,614"
+          "gross": "$253,040"
+        }
+      },
+      {
+        "id": 1550356,
+        "title": "El director",
+        "poster": "https://image.tmdb.org/t/p/w780/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg",
+        "year": 2026,
+        "rating": 6.2,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$238,830"
         }
       }
     ],
     "CN": [
       {
-        "id": 1439171,
-        "title": "Traces of Justice",
-        "poster": "https://image.tmdb.org/t/p/w780/u0uZxCR0hs7PFVFuvRmOjpxEK0S.jpg",
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
         "year": 2026,
-        "rating": 7,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$3,400,000"
-        }
-      },
-      {
-        "id": 1423191,
-        "title": "Resident Evil",
-        "poster": "https://image.tmdb.org/t/p/w780/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-        "year": 2026,
-        "rating": 7.5,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$2,700,000"
-        }
-      },
-      {
-        "id": 1563608,
-        "title": "Mr. & Mrs. Pardon",
-        "poster": "https://image.tmdb.org/t/p/w780/uofN38bDaG3qYeLoerXynlVRHRt.jpg",
-        "year": 2026,
-        "rating": 7,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$1,200,000"
-        }
-      },
-      {
-        "id": 499296,
-        "title": "Probation",
-        "poster": "https://image.tmdb.org/t/p/w780/mZiD19UuDcrPt9dZ0rGyHbxZswl.jpg",
-        "year": 1960,
         "rating": 6.4,
         "type": "movie",
         "backdrop": null,
@@ -1023,7 +978,22 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$945,000"
+          "gross": "$1,771,154"
+        }
+      },
+      {
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "year": 2026,
+        "rating": 7.6,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$1,064,201"
         }
       },
       {
@@ -1031,14 +1001,14 @@
         "title": "Everest: The Other Side",
         "poster": "https://image.tmdb.org/t/p/w780/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
         "year": 2026,
-        "rating": 6.5,
+        "rating": 6.3,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$897,430"
+          "gross": "$265,693"
         }
       },
       {
@@ -1053,7 +1023,7 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$219,980"
+          "gross": "$65,282"
         }
       },
       {
@@ -1061,67 +1031,37 @@
         "title": "Obsession",
         "poster": "https://image.tmdb.org/t/p/w780/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
         "year": 2026,
-        "rating": 8.2,
+        "rating": 8.1,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$64,114"
+          "gross": "$23,228"
         }
       }
     ],
     "BR": [
       {
-        "id": 1567605,
-        "title": "Ebenezer",
-        "poster": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
         "year": 2026,
-        "rating": 7.5,
+        "rating": 7.6,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$475,000"
+          "gross": "$1,309,078"
         }
       },
       {
-        "id": 1381071,
-        "title": "Godzilla Minus Zero",
-        "poster": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-        "year": 2026,
-        "rating": 7.7,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$305,000"
-        }
-      },
-      {
-        "id": 791523,
-        "title": "Wildwood",
-        "poster": "https://image.tmdb.org/t/p/w780/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-        "year": 2026,
-        "rating": 8.5,
-        "type": "movie",
-        "backdrop": null,
-        "overview": "",
-        "genres": [],
-        "daysUntil": null,
-        "boxOffice": {
-          "gross": "$185,088"
-        }
-      },
-      {
-        "id": 1437511,
-        "title": "How to Rob a Bank",
-        "poster": "https://image.tmdb.org/t/p/w780/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+        "id": 1538497,
+        "title": "Hexed",
+        "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
         "year": 2026,
         "rating": 6.4,
         "type": "movie",
@@ -1130,13 +1070,13 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$161,440"
+          "gross": "$359,662"
         }
       },
       {
-        "id": 1283515,
-        "title": "Verity",
-        "poster": "https://image.tmdb.org/t/p/w780/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+        "id": 1400336,
+        "title": "Focker In-Law",
+        "poster": "https://image.tmdb.org/t/p/w780/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
         "year": 2026,
         "rating": 7,
         "type": "movie",
@@ -1145,7 +1085,37 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$64,209"
+          "gross": "$330,000"
+        }
+      },
+      {
+        "id": 1286656,
+        "title": "I Play Rocky",
+        "poster": "https://image.tmdb.org/t/p/w780/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+        "year": 2026,
+        "rating": 8.3,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$206,316"
+        }
+      },
+      {
+        "id": 1078446,
+        "title": "Violent Night 2",
+        "poster": "https://image.tmdb.org/t/p/w780/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+        "year": 2026,
+        "rating": 6.8,
+        "type": "movie",
+        "backdrop": null,
+        "overview": "",
+        "genres": [],
+        "daysUntil": null,
+        "boxOffice": {
+          "gross": "$152,997"
         }
       },
       {
@@ -1160,22 +1130,22 @@
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$37,872"
+          "gross": "$7,884"
         }
       },
       {
-        "id": 1503762,
-        "title": "Sense and Sensibility",
-        "poster": "https://image.tmdb.org/t/p/w780/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+        "id": 1084244,
+        "title": "Toy Story 5",
+        "poster": "https://image.tmdb.org/t/p/w780/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
         "year": 2026,
-        "rating": 7.2,
+        "rating": 8.2,
         "type": "movie",
         "backdrop": null,
         "overview": "",
         "genres": [],
         "daysUntil": null,
         "boxOffice": {
-          "gross": "$9,848"
+          "gross": "$2,858"
         }
       }
     ]
