@@ -69,3 +69,72 @@ img[data-nimg="fill"] {
   -webkit-user-select: none;
   user-select: none;
 }
+
+/* ====== Snowfall overlay (mounted once in app/layout.tsx, all pages) ====== */
+.seriez-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.seriez-snow span {
+  position: absolute;
+  top: 0;
+  display: block;
+  font-size: calc(9px + var(--s, 0.5) * 14px);
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0.1em 0.1em 0.4em rgba(0, 0, 0, 0.4);
+  transform: translate3d(0, -12vh, 0);
+  animation: seriez-snowfall var(--d, 12s) linear var(--delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+.seriez-snow span::before {
+  content: "\2744\FE0E";
+}
+
+@keyframes seriez-snowfall {
+  0% {
+    transform: translate3d(0, -12vh, 0);
+    opacity: 0;
+  }
+  8% {
+    opacity: var(--o, 0.8);
+  }
+  25% {
+    transform: translate3d(var(--dx1, 0px), 20vh, 0);
+  }
+  50% {
+    transform: translate3d(var(--dx2, 0px), 50vh, 0);
+  }
+  75% {
+    transform: translate3d(var(--dx1, 0px), 80vh, 0);
+  }
+  92% {
+    opacity: var(--o, 0.8);
+  }
+  100% {
+    transform: translate3d(0, 112vh, 0);
+    opacity: 0;
+  }
+}
+
+.light .seriez-snow span {
+  color: rgba(89, 82, 232, 0.45);
+  text-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seriez-snow {
+    display: none;
+  }
+}
+
+@media print {
+  .seriez-snow {
+    display: none;
+  }
+}

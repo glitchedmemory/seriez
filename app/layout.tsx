@@ -15,6 +15,7 @@ import HumanProof from "@/components/HumanProof";
 import { isBot } from "@/lib/bot";
 import AdminAwareLayout from "@/components/AdminAwareLayout";
 import FeedbackWidget from "@/components/FeedbackWidget";
+import Snowfall from "@/components/Snowfall";
 import LocaleProvider from "@/components/LocaleProvider";
 import en from "@/messages/en.json";
 import ko from "@/messages/ko.json";
@@ -189,6 +190,7 @@ export default async function RootLayout({
             </AdminAwareLayout>
             <FeedbackWidget />
             <HumanProof />
+            <Snowfall />
           </ThemeProvider>
         </LocaleProvider>
         </BotProvider>
